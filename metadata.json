@@ -1,0 +1,8 @@
+{
+  "name": "BFF Space",
+  "description": "Um espaço digital acolhedor e divertido para melhores amigos, com chat, jogos, fotos e diário.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
